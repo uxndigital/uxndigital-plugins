@@ -1,0 +1,21 @@
+{
+  "name": "figma-connect",
+  "version": "0.1.0",
+  "description": "让使用第三方 API 的 Codex 通过 Figma 官方 MCP 读写设计稿。",
+  "author": {
+    "name": "uxndigital"
+  },
+  "homepage": "https://github.com/uxndigital/uxndigital-plugins",
+  "repository": "https://github.com/uxndigital/uxndigital-plugins",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "figma-connect",
+    "shortDescription": "通过 Figma 官方 MCP 读写设计稿",
+    "category": "Design",
+    "capabilities": [
+      "MCP",
+      "Skills"
+    ]
+  }
+}
